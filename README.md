@@ -1,121 +1,128 @@
 # Hi, I'm Sarah 👋
 
-Project Analyst with experience in construction compliance, engineering projects, regulatory governance, technical reporting and data-driven decision making.
+I'm a Project Analyst with a background that has taken a slightly unconventional route through **science, healthcare, automotive engineering and construction**.
 
-My background combines project delivery, scientific research and regulatory compliance with modern analytics tools including Power BI, Excel, Power Query, SharePoint and Power Platform solutions.
+The common thread has always been the same: give me a complicated problem, too much information and an inefficient process and I'll probably start wondering how I can make it work better.
 
-I enjoy transforming complex technical information into structured, accessible and actionable reporting systems that improve visibility, compliance and decision-making.
+My core toolkit is **Python, SQL, Excel and Power BI**, which I use across data analysis, reporting, database projects and problem solving. I also work with the Microsoft Power Platform, automation and AI, including experimenting with agents to reduce repetitive work and make information easier to use.
 
-Currently expanding my technical capabilities in:
-
-- SQL
-- Python
-- Machine Learning
-- AI & Automation
-- Microsoft Fabric
+I'm a STEM girl at heart. If I find a gap in my knowledge that is stopping me from solving something, I'm usually quite happy to teach myself the missing bit and try again.
 
 ---
 
-## What I Do
+## 💻 My Technical Toolkit
 
-### Data Analytics & Reporting
+### Data & Analysis
 
-- Power BI dashboard development
-- KPI reporting
-- Data transformation
-- Power Query development
-- Data modelling
-- Portfolio reporting
-- Compliance analytics
+- 🐍 **Python** – data analysis, APIs, automation and data science
+- 🗄️ **SQL** – relational databases, querying and Python integration
+- 📊 **Excel & Power Query** – analysis, data transformation and structured reporting
+- 📈 **Power BI** – dashboards, data modelling and visual analytics
+- 📍 **GIS** – an area I'm increasingly exploring for spatial and environmental data
 
-### Governance & Compliance
+### Automation & AI
 
-- Building Regulations
-- CDM 2015
-- Project Governance
-- Risk Management
-- Golden Thread Information
-- Health & Safety Documentation
-- Design Coordination
+- Power Automate
+- Power Apps
+- SharePoint
+- Microsoft 365
+- AI-assisted workflows
+- AI agents
+- Process automation
 
-### Process Improvement
+I like technology most when it solves an actual problem. A lot of my projects start with some variation of:
 
-- Workflow automation
-- SharePoint solutions
-- Power Platform development
-- Reporting standardisation
-- Information management
-- Digital transformation
+> *Surely there is a better way of doing this...*
+
+...which normally ends with me teaching myself something new and building it.
 
 ---
 
-## Featured Projects
+## 🚀 Projects
 
-### 📊 Construction Compliance Dashboard
+### 🐍 Python Projects
 
-Power BI dashboard designed to monitor:
+My Python work ranges from applications and APIs through to statistical data analysis.
 
-- Regulatory compliance
-- Risk management
-- Building Control activity
-- Project performance
-- Governance KPIs
+Current projects include:
 
-### 📈 Building Regulations Management System
+- **Anime Night Planner** – interactive Python application using the Jikan API
+- **Family Activity Tracker API** – Python, Flask and MySQL application
+- **SEN Persistent Absence Analysis** – collaborative analysis of Department for Education data, with my individual work focusing on regional and school-phase analysis
 
-Excel and Power Query solution developed to manage:
+➡️ [View Python Projects](https://github.com/SRaven92/Python-Projects)
 
-- Building Regulations compliance
-- Duty holder responsibilities
-- Building Control submissions
-- Fire Safety requirements
-- Compliance reporting
+### 🗄️ SQL Portfolio
 
-### ⚙️ Construction Compliance & Governance System
+Includes a **Construction Compliance Tracker** based around the type of regulatory and project information I work with professionally, using relational database design, queries, joins, functions and stored procedures.
 
-Excel-based governance platform providing:
+➡️ [View SQL Portfolio](https://github.com/SRaven92/SQL-Portfolio)
 
-- CDM compliance tracking
-- Deliverables management
-- Health & Safety File monitoring
-- Regulatory reporting
-- Portfolio management
+### 📊 Excel & Power BI
+
+Excel has been a major part of my project and reporting work, and I'm increasingly combining that experience with Power Query and Power BI to develop stronger data models, dashboards and analytical reporting.
+
+➡️ [View Power BI Projects](https://github.com/SRaven92/Power_BI)
 
 ---
 
-## Professional Background
+## 🔬 A Bit About My Background
 
-### Construction & Engineering
+My career has moved across several technical industries rather than following one straight path.
 
-Project Analyst supporting compliance, governance, Building Regulations, CDM and project delivery across multiple concurrent construction projects.
+**Science & Healthcare** 🔬  
+Over ten years across laboratory science, diagnostics, toxicology, healthcare, quality systems and regulated environments.
 
-### Automotive
+**Automotive & Engineering** 🚗  
+Project analysis across automotive engineering programmes, including technical reporting, engineering change management, financial tracking and programme governance.
 
-Project Analyst supporting multiple vehicle programmes, technical reporting, financial tracking, engineering change management and programme governance.
+**Construction & Compliance** 🏗️  
+I now work across construction projects, supporting CDM, Building Regulations, risk, governance, technical information and project reporting.
 
-### Science & Healthcare
+**Environment & Process Safety** 🌍  
+This is becoming another piece of the puzzle. I've started the **NEBOSH HSE Certificate in Process Safety Management** and I'm building my environmental science knowledge, particularly around environmental systems, pollution, hydrology and eventually environmental and spatial data.
 
-Over ten years of laboratory, healthcare and scientific experience across diagnostics, toxicology, quality systems and regulatory environments.
+Put all of that together and my background is becoming a slightly unusual mixture of:
 
----
+**Science + Engineering + Construction + Environment + Data**
 
-## Current Learning Journey
-
-I am currently building practical projects and coursework in:
-
-- SQL
-- Python
-- Machine Learning
-- Data Science
-- Power Platform
-- AI Solutions
-
-The repositories within this profile document both my existing professional experience and my continued development within Data Analytics and AI.
+And I quite like it that way.
 
 ---
 
-## Connect With Me
+## 🧠 Always Building Something
 
-🔗 LinkedIn
+I don't really learn tools just for the sake of having another badge.
 
-www.linkedin.com/in/sarah-ravenhill-040965219
+Most of my development happens alongside work: I find something useful, learn enough to understand it properly, build something with it and then work out what I need to learn next.
+
+At the moment that includes:
+
+- Developing more advanced Python and data science skills
+- Strengthening SQL through practical database projects
+- Building Power BI skills around the **PL-300** curriculum
+- Developing Power Platform knowledge around **PL-200**
+- Building and experimenting with AI agents and automation
+- Developing GIS skills for spatial and environmental analysis
+- Studying **NEBOSH Process Safety Management**
+- Continuing professional development in health, safety and environmental science
+
+The goal isn't to become an expert in everything.
+
+It's to build a broad enough technical toolkit that when I come across a problem, I can understand it, work with the data and figure out a better way forward.
+
+---
+
+## 🎯 Where I'm Heading
+
+I'm particularly interested in the space where **data, science, engineering and environmental information** meet.
+
+Whether that's analysing environmental data, understanding project risk, building an AI agent, automating an awkward process or turning a horrible spreadsheet into something people can actually use, I enjoy solving practical problems with technology.
+
+GitHub is where I'm documenting that journey, including the experiments, the projects that worked and the occasional fight with a 504 error.
+
+---
+
+## 🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/sarah-ravenhill-040965219)
