@@ -18,7 +18,7 @@ I'm a STEM girl at heart. If I find a gap in my knowledge that is stopping me fr
 - 🗄️ **SQL** – relational databases, querying and Python integration
 - 📊 **Excel & Power Query** – analysis, data transformation and structured reporting
 - 📈 **Power BI** – dashboards, data modelling and visual analytics
-- 📍 **GIS** – an area I'm increasingly exploring for spatial and environmental data
+- 📍 **GIS** – building spatial analysis skills for environmental and project data
 
 ### Automation & AI
 
@@ -98,14 +98,13 @@ Most of my development happens alongside work: I find something useful, learn en
 
 At the moment that includes:
 
-- Developing more advanced Python and data science skills
-- Strengthening SQL through practical database projects
-- Building Power BI skills around the **PL-300** curriculum
-- Developing Power Platform knowledge around **PL-200**
-- Building and experimenting with AI agents and automation
-- Developing GIS skills for spatial and environmental analysis
-- Studying **NEBOSH Process Safety Management**
-- Continuing professional development in health, safety and environmental science
+- Advanced Python and data science
+- SQL through practical database projects
+- Power BI skills around PL-300
+- Power Platform knowledge around PL-200
+- AI agents and automation
+- GIS and spatial analysis
+- Health, safety and environmental science
 
 The goal isn't to become an expert in everything.
 
