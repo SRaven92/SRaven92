@@ -73,15 +73,7 @@ Projects include:
 - **Family Finance Tracker** – zero-based budgeting and cash-flow forecasting across different pay cycles, with benefit, weekend and bank-holiday date logic
 - **TCR Car Collection & Race Tracker** – data management and performance analysis for a real collection of 250+ vintage TCR cars
 
-Across the portfolio I use **Power Query, structured tables, XLOOKUP, LET, FILTER, INDEX/MATCH, data validation, conditional formatting, PivotTables, dashboards and multi-sheet data modelling**.
-
 ➡️ [**View Excel Projects**](https://github.com/SRaven92/Excel-Analytics-Projects)
-
-### 📈 Power BI Projects
-
-I'm increasingly combining my existing reporting and analytical experience with **Power Query and Power BI** to develop stronger data models, interactive dashboards and visual reporting.
-
-➡️ [**View Power BI Projects**](https://github.com/SRaven92/Power_BI)
 
 ---
 
