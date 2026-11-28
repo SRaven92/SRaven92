@@ -50,13 +50,13 @@ Current projects include:
 - **Family Activity Tracker API** – Python, Flask and MySQL application
 - **SEN Persistent Absence Analysis** – collaborative analysis of Department for Education data, with my individual work focusing on regional and school-phase analysis
 
-➡️ **View Python Projects**
+➡️ [**View Python Projects**](https://github.com/SRaven92/Python-Projects)
 
 ### 🗄️ SQL Portfolio
 
 Includes a **Construction Compliance Tracker** based around the type of regulatory and project information I work with professionally, using relational database design, queries, joins, functions and stored procedures.
 
-➡️ **View SQL Portfolio**
+➡️ [**View SQL Portfolio**](https://github.com/SRaven92/SQL-Portfolio)
 
 ### 📊 Excel Projects
 
@@ -75,13 +75,13 @@ Projects include:
 
 Across the portfolio I use **Power Query, structured tables, XLOOKUP, LET, FILTER, INDEX/MATCH, data validation, conditional formatting, PivotTables, dashboards and multi-sheet data modelling**.
 
-➡️ **View Excel Projects**
+➡️ [**View Excel Projects**](https://github.com/SRaven92/Excel-Analytics-Projects)
 
 ### 📈 Power BI Projects
 
 I'm increasingly combining my existing reporting and analytical experience with **Power Query and Power BI** to develop stronger data models, interactive dashboards and visual reporting.
 
-➡️ **View Power BI Projects**
+➡️ [**View Power BI Projects**](https://github.com/SRaven92/Power_BI)
 
 ---
 
